@@ -1,6 +1,19 @@
-# HTML boilerplate
+<div align="center">
+
+# Html Boilerplate
 
 A simple universal HTML boilerplate
 
-Source: [Manuel Matuzovic](https://www.matuzo.at/blog/html-boilerplate/)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
 
+</div>
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/stussysenik/HTML-boilerplate.git
+cd HTML-boilerplate
+```
